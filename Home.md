@@ -1,6 +1,6 @@
 # Plugin developer wiki
 
-Build, test and publish plugins for GoControlPanel using the TypeScript plugin SDK.
+Build, test and publish plugins for TMControlPanel using the TypeScript plugin SDK.
 Plugin source, templates, config forms and immutable packages live in this registry.
 The panel provides the SDK, sandbox runtime and management UI.
 
@@ -12,6 +12,9 @@ it demonstrates commands, events, clickable UI, persistent storage and a setting
 3. [Developing and testing](https://github.com/MRegterschot/tmcontrolpanel-plugins/wiki/Developing-and-Testing): build, upload, run sandbox tests and iterate.
 4. [Configuration forms](https://github.com/MRegterschot/tmcontrolpanel-plugins/wiki/Configuration-Forms): describe fields, tabs, selectors and imports in the manifest.
 5. [Publishing](https://github.com/MRegterschot/tmcontrolpanel-plugins/wiki/Publishing): submit a reviewed, immutable plugin version.
+
+For example prompts and an AI-assisted workflow, see
+[Developing plugins with AI](https://github.com/MRegterschot/tmcontrolpanel-plugins/wiki/Developing-with-AI).
 
 For the full host API, events and capabilities, see the
 [SDK reference](https://github.com/MRegterschot/gocontrolpanel/blob/refactor/monorepo-gbx-service/docs/plugin-sdk.md).
